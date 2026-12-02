@@ -1,4 +1,4 @@
-Written against v0.4.1.
+Written against v0.4.2.
 
 Four interfaces let a host decide what the package cannot, and a fifth lets it add an external search provider. Each has a default that needs no host code. The package binds a default only when the application has not bound its own, and the application binds while registering, before any provider boots, so bind in a service provider's `register()`.
 
@@ -40,7 +40,7 @@ Then set `external.provider` to `bing` and put its settings under `external.prov
 
 ## What the add-on does not provide
 
-The add-on registers no commands, permissions or fieldtypes, and no Control Panel screens. Its Control Panel build (`resources/js/cp.js`) is an empty entry point.
+The add-on registers no commands, permissions or field types, and no Control Panel screens. Its Control Panel build (`resources/js/cp.js`) is an empty entry point.
 
 ## Reference
 
